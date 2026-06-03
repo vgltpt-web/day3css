@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Employee Profile Card</title>
+
+    <style>
+        body {
+            background-color: lightgray;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            color: navy;
+        }
+
+        .card {
+            width: 800px;
+            background-color: white;
+            border: 2px solid black;
+            padding: 20px;
+            margin: 30px auto;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            border-radius: 10px;
+        }
+
+        .image {
+            width: 250px;
+            height: 250px;
+            border: 2px solid black;
+            flex-shrink: 0;
+        }
+
+        .image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .info h2 {
+            margin: 0;
+            color: darkblue;
+        }
+
+        .info h3 {
+            color: green;
+            margin-top: 10px;
+        }
+
+        .info p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* Responsive Design */
+        @media screen and (max-width: 700px) {
+            .card {
+                width: 90%;
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .image {
+                width: 200px;
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Employee Profile</h1>
+
+    <div class="card">
+
+        <div class="image">
+            <img src="https://via.placeholder.com/250" alt="Employee Photo">
+        </div>
+
+        <div class="info">
+            <h2>Lakshminarayana</h2>
+            <h3>Front-End Developer</h3>
+
+            <p>
+                Lakshminarayana is a Front-End Developer who works with HTML,
+                CSS, and JavaScript to build attractive and responsive websites.
+                He enjoys learning new technologies, improving user experience,
+                and creating modern web applications.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
